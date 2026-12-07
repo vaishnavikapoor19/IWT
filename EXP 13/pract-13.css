@@ -1,0 +1,113 @@
+
+/* Product Card Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #fff3f5;
+    font-family: Arial, sans-serif;
+    color: #513b43;
+}
+
+header {
+    background-color: #eab8c8;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    color: #783e55;
+}
+
+.heading {
+    text-align: center;
+    color: #9b5570;
+    margin: 30px;
+}
+
+.product {
+    background: white;
+    width: 750px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid #f0cbd8;
+    border-radius: 18px;
+    display: flex;
+    gap: 25px;
+    box-shadow: 0 4px 12px #e5c2ce;
+}
+
+.image {
+    width: 45%;
+    position: relative;
+}
+
+.image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.image span {
+    background: #d77d9d;
+    color: white;
+    padding: 8px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.details {
+    width: 55%;
+    padding: 10px;
+}
+
+.stars {
+    color: orange;
+}
+
+.details h3 {
+    color: #b54d77;
+    font-size: 25px;
+}
+
+del {
+    color: gray;
+    font-size: 16px;
+}
+
+small {
+    background: #fce0e8;
+    padding: 5px;
+    font-size: 13px;
+}
+
+button {
+    background: #b65379;
+    color: white;
+    border: none;
+    padding: 13px 35px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #783e55;
+}
+
+.delivery {
+    font-size: 13px;
+    color: #8b6170;
+}
+
+footer {
+    background: #783e55;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 35px;
+}
