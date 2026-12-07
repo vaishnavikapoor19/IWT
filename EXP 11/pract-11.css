@@ -1,0 +1,86 @@
+
+/* External CSS */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8ef;
+    color: #493025;
+}
+
+header {
+    background-color: #f4c9a8;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #633d2e;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d2691e;
+}
+
+#home {
+    background-color: #fce5d2;
+    text-align: center;
+    padding: 35px;
+}
+
+button {
+    background-color: #8b4a32;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 20px;
+}
+
+h2 {
+    color: #8b4a32;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    width: 200px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 2px 3px 10px #d8bba7;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.emoji {
+    font-size: 40px;
+}
+
+.card b {
+    color: #c05a2b;
+    font-size: 20px;
+}
+
+#about {
+    text-align: center;
+    padding: 25px;
+}
+
+footer {
+    background-color: #633d2e;
+    text-align: center;
+    padding: 10px;
+    color: white;
+}
