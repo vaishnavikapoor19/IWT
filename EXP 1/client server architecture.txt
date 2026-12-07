@@ -1,0 +1,15 @@
+Aim:  Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Theory: Client–Server Architecture and HTTP Requests and Responses.
+
+Client–Server Architecture is a network model in which two main components, the client and the server, communicate with each other to exchange information and resources.
+A client is a device or application that requests services or information from a server. A web browser such as Google Chrome acts as a client. A server is a computer or software application that receives client requests, processes them, and sends the appropriate response.
+
+   
+
+HTTP (Hypertext Transfer Protocol) is a communication protocol used to transfer data between a web client and a web server. When a user enters a website URL in the browser, the browser sends an HTTP request to the server. The server processes the request and returns an HTTP response containing a status code, headers, and, when applicable, the requested content.
+The common HTTP methods include GET, which is used to retrieve data, and POST, which is commonly used to submit data to a server. HTTP status codes indicate the result of a request. For example, 200 OK indicates success, 404 Not Found indicates that the requested resource could not be found, and 500 Internal Server Error indicates a server-side error.
+
+Google Chrome Developer Tools provides a Network panel that allows us to inspect HTTP requests and responses. It displays information such as the request URL, request method, status code, request headers, response headers, and response content.
+Thus, by using browser Developer Tools, we can understand how clients and servers communicate and how HTTP requests and responses work in web applications.
+
