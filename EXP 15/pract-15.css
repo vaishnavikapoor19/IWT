@@ -1,0 +1,158 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #252d3a;
+}
+
+header {
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+nav {
+    background: #29466e;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.breaking {
+    background: #e94b4b;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.heading {
+    text-align: center;
+    color: #172b4d;
+    margin: 2rem;
+}
+
+.container {
+    display: flex;
+    gap: 2%;
+    padding: 2%;
+}
+
+.main-news {
+    width: 65%;
+    background: white;
+    padding: 1rem;
+    border-radius: 12px;
+}
+
+.main-news img {
+    width: 100%;
+    height: 18rem;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.side-news {
+    width: 33%;
+    background: white;
+    padding: 1rem;
+    border-radius: 12px;
+}
+
+.news {
+    background: #edf2f8;
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+}
+
+button {
+    background: #e94b4b;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+}
+
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 1.5rem;
+}
+
+.card {
+    background: white;
+    width: 14rem;
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #d5dce6;
+}
+
+.card div {
+    font-size: 2.5rem;
+}
+
+footer {
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Tablet View */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .main-news, .side-news {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 480px) {
+    nav {
+        gap: 1rem;
+    }
+
+    .categories {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+}
