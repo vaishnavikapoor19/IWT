@@ -1,0 +1,89 @@
+
+/* External CSS */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff4fa;
+    color: #49364d;
+}
+
+header {
+    background: linear-gradient(90deg, #d9b8f5, #f6c5df);
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: #76518d;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd6eb;
+}
+
+.profile {
+    background-color: white;
+    text-align: center;
+    margin: 25px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 20px;
+    box-shadow: 0 3px 12px #ddc4df;
+}
+
+.photo {
+    font-size: 75px;
+    background-color: #fce1f0;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin: auto;
+}
+
+.course {
+    color: #a05ab5;
+    font-weight: bold;
+}
+
+section {
+    padding: 15px 30px;
+    text-align: center;
+}
+
+section h2 {
+    color: #8953a2;
+}
+
+.box {
+    background-color: white;
+    padding: 15px;
+    margin: 15px auto;
+    width: 80%;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #e5cde5;
+}
+
+.box:hover {
+    background-color: #fce8f4;
+}
+
+footer {
+    background-color: #76518d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
