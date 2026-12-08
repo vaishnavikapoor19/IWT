@@ -1,0 +1,109 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f0ff;
+    text-align: center;
+    color: #44345f;
+}
+
+header {
+    background: #59447e;
+    color: white;
+    padding: 25px;
+    animation: slide 1.5s;
+}
+
+nav {
+    background: #302447;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+
+nav a:hover {
+    color: pink;
+    transition: 0.4s;
+}
+
+.welcome {
+    background: #e5dafa;
+    padding: 35px;
+}
+
+h2 {
+    animation: fade 2s;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 25px;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 15px;
+    transition: transform 0.5s;
+}
+
+.card:hover {
+    transform: scale(1.08) rotate(2deg);
+    box-shadow: 0 5px 15px #b8a5d6;
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+button {
+    background: #7555a8;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: #302447;
+    transform: translateY(-5px);
+}
+
+.about {
+    background: #e5dafa;
+    padding: 30px;
+}
+
+footer {
+    background: #302447;
+    color: white;
+    padding: 20px;
+}
+
+@keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slide {
+    from { transform: translateY(-40px); }
+    to { transform: translateY(0); }
+}
